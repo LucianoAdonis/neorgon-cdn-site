@@ -17,7 +17,7 @@
     "mime-types": "^2.0.0"
   },
   "devDependencies": {
-    "wrangler": "^3.0.0"
+    "wrangler": "^4.169.0"
   },
   "author": "Neorgon",
   "license": "MIT"
